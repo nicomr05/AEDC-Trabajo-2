@@ -44,11 +44,7 @@
 #' ```
 #'
 #' ````{r}
-#' library(mice, warn.conflicts = FALSE)
-#' library(naniar, warn.conflicts = FALSE)
-#' library(tibble, warn.conflicts = FALSE)
-#'
-#' source("miteco.R")
+#' readRDS("datos/bikes.rds")
 #' ````
 #'
 #'
