@@ -1,5 +1,5 @@
 # Carga de datos
-bikes <- read.csv("../bikesharing/hour.csv")
+bikes <- read.csv("datos/hour.csv")
 
 str(bikes)
 summary(bikes)
